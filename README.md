@@ -9,3 +9,9 @@ This is my first Git and GitHub project.
 - Commits
 - Branches
 - Collaboration
+## My goals
+
+- Learn C++
+- Learn Git
+- Learn GitHub
+- Build projects
